@@ -1,0 +1,520 @@
+﻿@model List<FavoriteJob>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Jobs - CareerConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   
+ 
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a asp-action="Seeker" asp-controller="Dashboard"  class="back-button">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </a>
+            <div class="favorites-count">
+                <i class="fas fa-heart"></i>  @Model.Count Favorite Jobs
+            </div>
+        </div>
+
+        <h1 class="page-title">
+            <i class="fas fa-heart"></i> My Favorite Jobs
+        </h1>
+
+        <div class="search-container">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search favorite jobs...">
+            </div>
+
+            <select class="filter-select" id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="development">Development</option>
+                <option value="design">Design</option>
+                <option value="marketing">Marketing</option>
+                <option value="business">Business</option>
+            </select>
+        </div>
+
+        <div class="favorites-grid">
+            @foreach(var job in Model) {
+                <!-- Favorite Job 1 -->
+                <div class="favorite-card">
+                    <div class="job-header">
+                        <form asp-action="RemoveFavorite" asp-controller="Seeker" asp-route-JobId="@job.Id" method="post">
+                            <input type="hidden" name="jobId" value="@job.JobId" />
+                    <button class="remove-btn" title="Remove from favorites">
+                        <i class="fas fa-times"></i>
+                    </button>
+                      </form>  
+                        <img src="@("data:image/jpeg;base64," + Convert.ToBase64String(job.Job.jobImage))" alt="@job.Job.Skills" class="job-image">
+                    <h2 class="job-title">@job.Job.Title</h2>
+                    <div class="job-company">@job.Job.CompanyName</div>
+                    <div class="job-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>@job.Job.Location</span>
+                    </div>
+                </div>
+
+                <div class="job-content">
+                    <div class="job-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Job Type</span>
+                            <span class="detail-value">@job.Job.JobType</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Experience</span>
+                            <span class="detail-value">@job.Job.experiencelevel</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Salary</span>
+                            <span class="detail-value salary">@job.Job.MinSalary - @job.Job.MaxSalary</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Posted</span>
+                                <span class="detail-value">@job.Job.Created.ToString("MMM dd, yyyy")</span>
+                        </div>
+                    </div>
+
+                    <div class="job-email">
+                        <i class="fas fa-envelope"></i>
+                        <a >@job.Job.Email</a>
+                    </div>
+
+                    <div class="action-buttons">
+                            <a asp-action="jobDetail" asp-controller="Seeker" asp-route-jobid="@job.Job.Id" class="view-btn">
+                            <i class="fas fa-eye"></i> View Details
+                        </a>
+                            <a asp-action="JobApply" asp-controller="Seeker" asp-route-JobId="@job.Job.Id" class="apply-btn">
+                            <i class="fas fa-paper-plane"></i> Apply Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            }
+            
+            <!-- Empty state (hidden when there are favorites) -->
+            <!--
+            <div class="empty-state">
+                <div class="empty-icon">
+                    <i class="fas fa-heart-broken"></i>
+                </div>
+                <h2 class="empty-title">No favorite jobs yet</h2>
+                <p class="empty-text">Start saving jobs you're interested in by clicking the heart icon.</p>
+                <a href="job-listings.html" class="view-btn">
+                    <i class="fas fa-briefcase"></i> Browse Jobs
+                </a>
+            </div>
+            -->
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('searchInput');
+            const categoryFilter = document.getElementById('categoryFilter');
+            const favoriteCards = document.querySelectorAll('.favorite-card');
+            const removeButtons = document.querySelectorAll('.remove-btn');
+
+            // Search functionality
+            searchInput.addEventListener('input', function() {
+                const searchText = this.value.toLowerCase();
+
+                favoriteCards.forEach(card => {
+                    const jobTitle = card.querySelector('.job-title').textContent.toLowerCase();
+                    const company = card.querySelector('.job-company').textContent.toLowerCase();
+
+                    if (jobTitle.includes(searchText) || company.includes(searchText)) {
+                        card.style.display = '';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+
+            // Remove from favorites functionality
+            removeButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const card = this.closest('.favorite-card');
+                    card.style.opacity = '0';
+                    card.style.transform = 'scale(0.9)';
+                    card.style.transition = 'all 0.3s ease';
+
+                    setTimeout(() => {
+                        card.remove();
+
+                        // Update favorites count
+                        const remainingCards = document.querySelectorAll('.favorite-card').length;
+                        document.querySelector('.favorites-count').innerHTML = `<i class="fas fa-heart"></i> ${remainingCards} Favorite Jobs`;
+
+                        // Show empty state if no favorites left
+                        if (remainingCards === 0) {
+                            const emptyState = document.createElement('div');
+                            emptyState.className = 'empty-state';
+                            emptyState.innerHTML = `
+                                <div class="empty-icon">
+                                    <i class="fas fa-heart-broken"></i>
+                                </div>
+                                <h2 class="empty-title">No favorite jobs yet</h2>
+                                <p class="empty-text">Start saving jobs you're interested in by clicking the heart icon.</p>
+                                <a href="job-listings.html" class="view-btn">
+                                    <i class="fas fa-briefcase"></i> Browse Jobs
+                                </a>
+                            `;
+                            document.querySelector('.favorites-grid').appendChild(emptyState);
+                        }
+                    }, 300);
+                });
+            });
+
+            // Animation for cards
+            favoriteCards.forEach((card, index) => {
+                card.style.opacity = "0";
+                card.style.transform = "translateY(20px)";
+                card.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+
+                setTimeout(() => {
+                    card.style.opacity = "1";
+                    card.style.transform = "translateY(0)";
+                }, 100 + (index * 100));
+            });
+        });
+    </script>
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-light: #6366f1;
+            --secondary: #10b981;
+            --secondary-light: #ecfdf5;
+            --danger: #ef4444;
+            --gray-text: #6b7280;
+            --card-shadow: 0 10px 15px -3px rgba(0,0,0,0.1),0 4px 6px -2px rgba(0,0,0,0.05);
+            --border-color: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: #f9fafb;
+            color: #1f2937;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--primary);
+            color: #fff;
+            padding: 0.8rem 1.5rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+            .back-button:hover {
+                background: var(--primary-light);
+            }
+
+        .favorites-count {
+            background: var(--primary);
+            color: #fff;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        /* Page title */
+        .page-title {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+
+            .page-title i {
+                color: var(--primary);
+            }
+
+        /* Search and filter */
+        .search-container {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .search-box {
+            position: relative;
+            flex: 1;
+        }
+
+            .search-box i {
+                position: absolute;
+                left: 1rem;
+                top: 50%;
+                transform: translateY(-50%);
+                color: var(--gray-text);
+            }
+
+            .search-box input {
+                width: 100%;
+                padding: 0.8rem 1rem 0.8rem 3rem;
+                border-radius: 12px;
+                border: 1px solid var(--border-color);
+                font-size: 1rem;
+            }
+
+        .filter-select {
+            padding: 0.8rem 1rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            background: #fff;
+        }
+
+        /* Favorites grid */
+        .favorites-grid {
+            display: grid;
+            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        }
+
+        /* Favorite card */
+        .favorite-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s;
+        }
+
+            .favorite-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1),0 10px 10px -5px rgba(0,0,0,0.04);
+            }
+
+        /* Job header */
+        .job-header {
+            background: var(--primary-light);
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+            position: relative;
+        }
+
+            .job-header img.job-image {
+                width: 70px;
+                height: 70px;
+                border-radius: 12px;
+                object-fit: cover;
+                margin-bottom: 0.5rem;
+            }
+
+        .job-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .job-company {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .job-location {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.25rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Remove button */
+        .remove-btn {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            background: rgba(255,255,255,0.3);
+            color: #fff;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s;
+        }
+
+            .remove-btn:hover {
+                background: var(--danger);
+            }
+
+        /* Job content */
+        .job-content {
+            padding: 1rem;
+        }
+
+        .job-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .detail-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .detail-label {
+            font-size: 0.8rem;
+            color: var(--gray-text);
+        }
+
+        .detail-value {
+            font-weight: 500;
+        }
+
+        .salary {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        /* Email */
+        .job-email {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--secondary-light);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+            .job-email a {
+                color: var(--secondary);
+                font-weight: 500;
+                text-decoration: none;
+            }
+
+                .job-email a:hover {
+                    text-decoration: underline;
+                }
+
+        /* Action buttons */
+        .action-buttons {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .view-btn,
+        .apply-btn {
+            flex: 1;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 0.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .view-btn {
+            background: var(--primary);
+        }
+
+            .view-btn:hover {
+                background: var(--primary-light);
+            }
+
+        .apply-btn {
+            background: var(--secondary);
+        }
+
+            .apply-btn:hover {
+                background: #0da271;
+            }
+
+        /* Empty state */
+        .empty-state {
+            text-align: center;
+            padding: 2rem;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            grid-column: 1 / -1;
+        }
+
+            .empty-state i {
+                font-size: 3rem;
+                color: var(--gray-text);
+                margin-bottom: 1rem;
+            }
+
+       /*  /* Responsive */
+       /*  media (max-width: 900px) {
+            .favorites-grid
+
+        {
+            grid-template-columns: 1fr;
+        }
+
+        .search-container {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .filter-select {
+            width: 100%;
+        }
+
+        }
+
+        media (max-width: 600px) {
+            .job-details
+
+        {
+            grid-template-columns: 1fr;
+        }
+
+        .action-buttons {
+            flex-direction: column;
+        } */
+ */
+        }
+    </style>
+
+</body>
+
+</html>

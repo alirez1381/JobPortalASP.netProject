@@ -1,0 +1,175 @@
+﻿@using JobPortal.ViewModels
+@model ShowProfileVM
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarah Mohammadi - CareerConnect Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="~/Layout/assets/ShowProfile.css" />
+</head>
+<main>
+    <div class="profile-card">
+        <!-- Profile Sidebar -->
+        <div class="profile-sidebar">
+            <img src="@("data:image/jpeg;base64," + Convert.ToBase64String(Model.image))" alt="User Avatar" @* class="navbar-avatar" *@>
+            <h2 class="profile-name">@Model.FirstName @Model.LastName</h2>
+            <p class="profile-title">Senior UI/UX Designer</p>
+
+            <div class="profile-stats">
+                <div class="stat">
+                    <div class="stat-value">5+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">24</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+            </div>
+
+            <div class="resume-download">
+                <h3>Download My Resume</h3>
+                <a href="#" class="download-btn">
+                    <i class="fas fa-file-download"></i> Download PDF
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Profile Content -->
+        <div class="profile-content">
+            <h2 class="section-title">
+                <i class="fas fa-user"></i> Professional Profile
+            </h2>
+
+            <div class="about">
+                <p>@Model.AboutMe</p>
+            </div>
+
+            <h2 class="section-title">
+                <i class="fas fa-info-circle"></i> Contact Information
+            </h2>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">
+                        <i class="fas fa-envelope"></i> Email
+                    </div>
+                    <div class="info-value">@Model.Email</div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-label">
+                        <i class="fas fa-phone"></i> Phone
+                    </div>
+                    <div class="info-value">@Model.UserPhoneNumber</div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-label">
+                        <i class="fas fa-map-marker-alt"></i> Location
+                    </div>
+                    <div class="info-value">@Model.UserLocation</div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-label">
+                        <i class="fas fa-globe"></i> Languages
+                    </div>
+                    <div class="info-value">@Model.Language</div>
+                </div>
+            </div>
+
+            <h2 class="section-title">
+                <i class="fas fa-star"></i> Skills & Expertise
+            </h2>
+
+            <div class="skills">
+                <div class="skill">
+                    <i class="fas fa-check"></i> UI/UX Design
+                </div>
+                <div class="skill">
+                    <i class="fas fa-check"></i> User Research
+                </div>
+                <div class="skill">
+                    <i class="fas fa-check"></i> Wireframing
+                </div>
+                <div class="skill">
+                    <i class="fas fa-check"></i> Prototyping
+                </div>
+                <div class="skill">
+                    <i class="fas fa-check"></i> Figma
+                </div>
+                <div class="skill">
+                    <i class="fas fa-check"></i> Adobe XD
+                </div>
+                <div class="skill">
+                    <i class="fas fa-check"></i> Sketch
+                </div>
+                <div class="skill">
+                    <i class="fas fa-check"></i> HTML/CSS
+                </div>
+            </div>
+
+
+
+            <div class="action-buttons">
+                <button class="action-btn primary">
+                    <i class="fas fa-file-download"></i> Download Resume
+                </button>
+                <button class="action-btn secondary">
+                    <i class="fas fa-envelope"></i> Contact Me
+                </button>
+                <button class="action-btn secondary">
+                    <i class="fas fa-share-alt"></i> Share Profile
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simple animation for page elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.profile-img, .profile-name, .info-item, .skill, .resume-download');
+
+            elements.forEach((element, index) => {
+                element.style.opacity = "0";
+                element.style.transform = "translateY(20px)";
+                element.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+
+                setTimeout(() => {
+                    element.style.opacity = "1";
+                    element.style.transform = "translateY(0)";
+                }, 100 + (index * 100));
+            });
+
+            // Handle contact button click
+            document.querySelector('.action-btn.primary').addEventListener('click', function() {
+                alert('Resume download started!');
+            });
+
+            document.querySelectorAll('.action-btn.secondary')[0].addEventListener('click', function() {
+                alert('Contact form will open in a real application.');
+            });
+
+            document.querySelectorAll('.action-btn.secondary')[1].addEventListener('click', function() {
+                alert('Profile link copied to clipboard!');
+            });
+
+            // Handle the download button in the sidebar
+            document.querySelector('.download-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Resume download started!');
+            });
+        });
+    </script>
+</main>
+</html>

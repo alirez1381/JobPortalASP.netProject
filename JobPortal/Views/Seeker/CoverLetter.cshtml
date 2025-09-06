@@ -1,0 +1,120 @@
+﻿@model JobPortal.ViewModels.CoverLetterVM
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover Letter - CareerConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/Layout/assets/CoverLetter.css" />
+    
+</head>
+
+
+<main>
+    <div class="cover-letter-container" id="coverLetterContent">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="applicant-info">
+                <img src="@("data:image/jpeg;base64," + Convert.ToBase64String(Model.image))" alt="@Model.FirstName @Model.LastName" class="avatar">
+                <h1 class="applicant-name">@Model.FirstName @Model.LastName</h1>
+                <p class="applicant-title">@Model.JobTitle</p>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <span>@Model.Email</span>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <span>@Model.UserPhoneNumber</span>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <span>@Model.UserLocation</span>
+                </div>
+            </div>
+
+            @* <div class="download-resume">
+                <h3>Download Resume</h3>
+                <a asp-controller="Seeker" asp-action="DownloadResume" asp-route-path="@Model.ResumePath" class="download-btn">
+                    <i class="fas fa-file-download"></i> Download PDF
+                </a>
+            </div> *@
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <div class="header">
+                <h2 class="job-title">@Model.JobTitle</h2>
+                <p class="company">@Model.CompanyName</p>
+                <p class="date">@DateTime.UtcNow.ToString("MMMM dd, yyyy")</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="cover-letter">
+                <p>@Model.Letter</p>
+            </div>
+
+            <div class="signature">
+                <div class="signature-name">@Model.FirstName @Model.LastName</div>
+                <div class="signature-line"></div>
+                <p>@Model.JobTitle</p>
+            </div>
+
+            <div class="action-buttons">
+                <button class="action-btn primary" onclick="window.print()">
+                    <i class="fas fa-print"></i> Print Cover Letter
+                </button>
+                @* <button class="action-btn secondary" id="downloadPdfBtn">
+                    <i class="fas fa-download"></i> Download Cover Letter as PDF
+                </button> *@
+            </div>
+        </div>
+    </div>
+</main>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Animation for elements
+        const elements = document.querySelectorAll('.avatar, .applicant-name, .contact-item, .download-resume, .job-title, p');
+        elements.forEach((element, index) => {
+            element.style.opacity = "0";
+            element.style.transform = "translateY(20px)";
+            element.style.transition = "opacity 0.8s ease, transform 0.8s ease";
+            setTimeout(() => {
+                element.style.opacity = "1";
+                element.style.transform = "translateY(0)";
+            }, 100 + (index * 100));
+        });
+
+        // Download Cover Letter as PDF
+        const downloadBtn = document.getElementById('downloadPdfBtn');
+        downloadBtn.addEventListener('click', () => {
+            const element = document.getElementById('coverLetterContent'); // فقط کاور لتر
+            const opt = {
+                margin: 0.5,
+                filename: 'CoverLetter.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2 },
+                jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' },
+                pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
+            };
+            html2pdf().set(opt).from(element).save();
+        });
+    });
+</script>
+</html>

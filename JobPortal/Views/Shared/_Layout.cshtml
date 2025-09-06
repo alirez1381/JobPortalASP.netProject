@@ -1,0 +1,121 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using JobPortal.Areas.Identity.Data
+@inject UserManager<ApplicationUser> UserManager
+@inject SignInManager<ApplicationUser> SignInManager
+@inject RoleManager<IdentityRole> RoleManager
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CareerConnect Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="~/Layout/assets/navbar.css" />
+</head>
+<body>
+
+    
+
+
+    <div class="navbar">
+        <header class="navbar-header">
+            <div class="navbar-logo-container">
+                <div class="navbar-logo">SP</div>
+                <div class="navbar-logo-text">SnatePortal</div>
+            </div>
+
+            <div class="navbar-right-side">
+                <nav class="navbar-nav">
+                    <a asp-controller="Home" asp-action="Index">Home</a>
+                    <a asp-controller="Home" asp-action="JobList">Job Opportunities</a>
+                    @if (User.IsInRole("Employer") || User.IsInRole("Employer"))
+                    {
+                        
+                            <a asp-controller="Employer" asp-action="Dashboared">Dashboared</a>
+                   
+
+                    }
+                    @if (User.IsInRole("admins"))
+                    {
+
+                        <a asp-controller="Admin" asp-action="Dashboard">Dashboared</a>
+                     
+                    }
+                    @if (User.IsInRole("Seeker"))
+                    {
+
+                        <a asp-controller="Seeker" asp-action="Dashboard">Dashboared</a>
+
+                    }
+                </nav>
+
+                @if (SignInManager.IsSignedIn(User))
+                {
+                    var user = await UserManager.GetUserAsync(User);
+                    <div class="navbar-user-profile">
+                        @if (user.Image != null)
+                        {
+                            <img src="@("data:image/jpeg;base64," + Convert.ToBase64String(user.Image))" alt="User Avatar" class="navbar-avatar">
+                        }
+                        else
+                        {
+                            <img src="~/images/default-avatar.png" alt="User Avatar" class="navbar-avatar">
+                        }
+
+                        <span class="navbar-username">@user.Firstname @user.Lastname</span>
+                        <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline">
+                            <button type="submit" class="navbar-logout-btn" title="Logout">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </button>
+                        </form>
+                    </div>
+                }
+                else
+                {
+                    <div class="navbar-auth-buttons">
+                        <a class="navbar-login" asp-controller="Account" asp-action="Login">Login</a>
+                        <a class="navbar-register" asp-controller="Account" asp-action="Register">Register</a>
+                    </div>
+                }
+            </div>
+        </header>
+    </div>
+
+    <div class="main-content">
+        @RenderBody()
+    </div>
+    @if (TempData["success"] != null)
+    {
+
+        <link href="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" rel="stylesheet" />
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+        <script src="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+
+        <script>
+            $(document).ready(function () {
+                toastr.success('@Html.Raw(TempData["success"])', '');
+            });
+        </script>
+    }
+
+    @if (TempData["error"] != null)
+    {
+
+        <link href="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" rel="stylesheet" />
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+        <script src="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+
+        <script>
+            $(document).ready(function () {
+                toastr.error('@Html.Raw(TempData["error"])','');
+            });
+        </script>
+    }
+
+     @section Scripts {
+        <partial name="_ValidationScriptsPartial" />
+    } 
+</body>
+</html>

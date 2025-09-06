@@ -1,0 +1,232 @@
+﻿@model JobPortal.ViewModels.EditProfileVM
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile - CareerConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="~/Layout/assets/Edit Profile.css" />
+</head>
+<main>
+
+
+    <form asp-action="EditProfilePost" asp-controller="Account" method="post" enctype="multipart/form-data">
+        <div class="edit-profile-container">
+            <!-- Edit Sidebar -->
+            <div class="edit-sidebar">
+                <div class="profile-img-container">
+                    @if (Model.Image != null)
+                    {
+                        <img src="data:image/png;base64,@Convert.ToBase64String(Model.Image)" />
+                    }
+                    else
+                    {
+                        <img src="~/Layout/assets/image/image.png" alt="Default Profile" />
+                    }
+
+
+
+
+                    <div class="change-photo-btn" onclick="document.getElementById('ImageUpload').click();">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <input type="file" asp-for="NewImage" id="ImageUpload" style="display:none" accept="image/*" />
+                    
+                </div>
+
+
+                <div class="sidebar-stats">
+                    <div class="stat">
+                        <div class="stat-value">5+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">24</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a asp-action="ShowProfile" type="button" class="action-btn secondary">
+                        <i class="fas fa-eye"></i> Preview Profile
+                    </a>
+                </div>
+            </div>
+
+            <!-- Edit Content -->
+            <div class="edit-content">
+                
+
+                <div class="edit-section">
+                    <h2 class="section-title">
+                        <i class="fas fa-user"></i> Personal Information
+                    </h2>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-user"></i> First Name
+                            </label>
+                            <input type="text" class="form-input" asp-for="Firstname">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-user"></i> Last Name
+                            </label>
+                            <input type="text" class="form-input" asp-for="Lastname">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-briefcase"></i> Job Title
+                            </label>
+                            <input type="text" class="form-input" asp-for="JobTitle">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-envelope"></i> Email
+                            </label>
+                            <input type="email" class="form-input" asp-for="Email">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-phone"></i> Phone
+                            </label>
+                            <input type="tel" class="form-input" asp-for="PhoneNumber">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-map-marker-alt"></i> Location
+                            </label>
+                            <input type="text" class="form-input" asp-for="Location">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <i class="fas fa-globe"></i> Languages
+                            </label>
+                            <input type="text" class="form-input" asp-for="Languages">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="edit-section">
+                    <h2 class="section-title">
+                        <i class="fas fa-file-alt"></i> About Me
+                    </h2>
+                    <div class="form-group">
+                        <textarea asp-for="aboutme" class="form-input"></textarea>
+                    </div>
+                </div>
+
+                <div class="edit-section">
+                    <h2 class="section-title">
+                        <i class="fas fa-star"></i> Skills & Expertise
+                    </h2>
+
+                    <div class="skills-manager">
+                        <h3>Your Skills</h3>
+                        <div class="current-skills">
+                            <div class="skill-tag">UI/UX Design <span class="remove-skill"><i class="fas fa-times"></i></span></div>
+                            <div class="skill-tag">User Research <span class="remove-skill"><i class="fas fa-times"></i></span></div>
+                            <div class="skill-tag">Wireframing <span class="remove-skill"><i class="fas fa-times"></i></span></div>
+                            <div class="skill-tag">Prototyping <span class="remove-skill"><i class="fas fa-times"></i></span></div>
+                            <div class="skill-tag">Figma <span class="remove-skill"><i class="fas fa-times"></i></span></div>
+                            <div class="skill-tag">Adobe XD <span class="remove-skill"><i class="fas fa-times"></i></span></div>
+                        </div>
+
+                        <div class="add-skill-form">
+                            <input type="text" class="skill-input" placeholder="Add a new skill">
+                            <button type="button" class="add-skill-btn">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="edit-section">
+                    <h2 class="section-title">
+                        <i class="fas fa-file-pdf"></i> Resume
+                    </h2>
+                    <div class="upload-box" onclick="document.getElementById('ResumeUpload').click();">
+                        <div class="upload-icon">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <p class="upload-text">Drag & drop your resume here or click to browse</p>
+                        <input type="file" asp-for="ResumeFile" id="ResumeUpload" style="display:none" accept=".pdf,.doc,.docx" />
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button type="submit" class="action-btn primary">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <button type="button" class="action-btn secondary">
+                        <i class="fas fa-times"></i> Cancel
+                    </button>
+                    <button type="button" class="action-btn danger">
+                        <i class="fas fa-trash-alt"></i> Delete Account
+                    </button>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <script>
+        // Skill management
+        document.addEventListener('DOMContentLoaded', function () {
+            // Remove skill
+            document.querySelectorAll('.remove-skill').forEach(button => {
+                button.addEventListener('click', function () {
+                    this.parentElement.remove();
+                });
+            });
+
+            // Add new skill
+            const addSkillBtn = document.querySelector('.add-skill-btn');
+            const skillInput = document.querySelector('.skill-input');
+            addSkillBtn.addEventListener('click', function () {
+                if (skillInput.value.trim() !== '') {
+                    const newSkill = document.createElement('div');
+                    newSkill.className = 'skill-tag';
+                    newSkill.innerHTML = `${skillInput.value} <span class="remove-skill"><i class="fas fa-times"></i></span>`;
+                    document.querySelector('.current-skills').appendChild(newSkill);
+                    skillInput.value = '';
+                    newSkill.querySelector('.remove-skill').addEventListener('click', function () {
+                        this.parentElement.remove();
+                    });
+                }
+            });
+
+            skillInput.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    addSkillBtn.click();
+                    e.preventDefault();
+                }
+            });
+
+            // Preview selected profile image
+            // document.getElementById('ImageUpload').addEventListener('change', function () {
+            //     const reader = new FileReader();
+            //     reader.onload = function (e) {
+            //         document.getElementById('profilePreview').src = e.target.result;
+            //     };
+            //     reader.readAsDataURL(this.files[0]);
+            // });
+
+            // Show resume file name
+            // document.getElementById('ResumeUpload').addEventListener('change', function () {
+            //     if (this.files.length > 0) {
+            //         document.querySelector('.upload-text').innerText = "Selected: " + this.files[0].name;
+            //     }
+            // });
+        });
+    </script>
+</main>
+
+</html>

@@ -1,0 +1,115 @@
+﻿@model JobPortal.ViewModels.JobApplyVM;
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Job - CareerConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link  rel="stylesheet"  href="~/Layout/assets/JobApply.css" />
+
+</head>
+<main>
+    <div class="application-container">
+        <div class="application-header">
+            <h1>Apply for Position</h1>
+            <p>Complete your application for the following job position</p>
+        </div>
+
+        <div class="application-content">
+            <div class="job-info">
+                <div class="job-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="job-details">
+                    <h2>@Model.Requierdskills</h2>
+                    <p>@Model.Joblocation</p>
+                </div>
+            </div>
+
+            <form asp-action="JobApply" asp-controller="Seeker" method="post" enctype="multipart/form-data">
+                <div class="form-section">
+                    <h2 class="section-title">
+                        <i class="fas fa-user"></i> Personal Information
+                    </h2>
+                    <input type="hidden" asp-for="Jobid" />
+
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label"><i class="fas fa-user"></i> First Name</label>
+                            <input asp-for="FirstNAme" class="form-input" placeholder="Enter your first name" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label"><i class="fas fa-user"></i> Last Name</label>
+                            <input asp-for="LastNAme" class="form-input" placeholder="Enter your last name" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label"><i class="fas fa-envelope"></i> Email Address</label>
+                            <input asp-for="Email" type="email" class="form-input" placeholder="Enter your email" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label"><i class="fas fa-phone"></i> Phone Number</label>
+                            <input asp-for="PhoneNumber" type="tel" class="form-input" placeholder="Enter your phone number" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label"><i class="fas fa-phone"></i> Phone Number</label>
+                            <input asp-for="Joblocation" type="tel" class="form-input" placeholder="Enter your location" />
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label"><i class="fas fa-phone"></i> Phone Number</label>
+                            <input asp-for="Requierdskills" type="tel" class="form-input" placeholder="Enter your location" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h2 class="section-title"><i class="fas fa-file-alt"></i> Application Details</h2>
+
+                    <div class="form-group">
+                        <label class="form-label"><i class="fas fa-pen"></i> Cover Letter</label>
+                        <textarea asp-for="letter" class="form-input" placeholder="Tell us why you're interested in this position..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label"><i class="fas fa-paperclip"></i> Resume Upload</label>
+                        <div class="upload-box" id="resumeUpload">
+                            <div class="upload-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                            <p class="upload-text">Drag & drop your resume here or click to browse</p>
+                            <input asp-for="resume" type="file" class="upload-btn" accept=".pdf,.doc,.docx" />
+                            <p class="file-name" id="fileName">No file selected</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Submit Application
+                    </button>
+                    <a asp-action="Index" asp-controller="Seeker" class="btn btn-secondary">
+                        <i class="fas fa-times"></i> Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    @* <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const input = document.querySelector('input[type="file"]');
+            const fileName = document.getElementById('fileName');
+
+            input.addEventListener('change', function () {
+                if (this.files && this.files[0]) {
+                    fileName.textContent = this.files[0].name;
+                }
+            });
+        });
+    </script> *@
+</main>
+</html>

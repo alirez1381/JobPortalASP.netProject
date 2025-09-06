@@ -1,0 +1,496 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\controllers\\seekercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\controllers\\seekercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\employer\\editjob.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\employer\\editjob.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\employer\\createjob.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\employer\\createjob.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\wwwroot\\layout\\assets\\coverletter.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\wwwroot\\layout\\assets\\coverletter.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\employer\\jobapplicant.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\employer\\jobapplicant.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\viewmodels\\applicantprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\viewmodels\\applicantprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\viewmodels\\showprofilevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\viewmodels\\showprofilevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\employer\\showjobapplicantprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\employer\\showjobapplicantprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\account\\showprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\account\\showprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\employer\\dashboared.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\employer\\dashboared.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\seeker\\coverletter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\seeker\\coverletter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\wwwroot\\layout\\assets\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\wwwroot\\layout\\assets\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\viewmodels\\employerdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\viewmodels\\employerdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\viewmodels\\jobwithmetricsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\viewmodels\\jobwithmetricsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\iservice\\jobanalyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\iservice\\jobanalyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\iservice\\ijobanalyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\iservice\\ijobanalyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\jobportal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\jobportal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\areas\\identity\\data\\jobportalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\areas\\identity\\data\\jobportalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\models\\jobmetricdaily.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\models\\jobmetricdaily.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\desktop\\web_pgu-main\\jobportal\\migrations\\20250903204145_add-analyticdashbard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\migrations\\20250903204145_add-analyticdashbard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateJob.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\CreateJob.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Employer\\CreateJob.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\CreateJob.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Employer\\CreateJob.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T07:08:44.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditJob.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\EditJob.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Employer\\EditJob.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\EditJob.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Employer\\EditJob.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T06:16:36.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicantProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\ViewModels\\ApplicantProfileViewModel.cs",
+              "RelativeDocumentMoniker": "JobPortal\\ViewModels\\ApplicantProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\ViewModels\\ApplicantProfileViewModel.cs",
+              "RelativeToolTip": "JobPortal\\ViewModels\\ApplicantProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:11:18.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JobApplicant.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\JobApplicant.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Employer\\JobApplicant.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\JobApplicant.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Employer\\JobApplicant.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T06:01:32.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Program.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Program.cs",
+              "RelativeToolTip": "JobPortal\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAowDIAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T23:02:22.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "JobPortal\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAAAC4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T22:52:49.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CoverLetter.css",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\wwwroot\\Layout\\assets\\CoverLetter.css",
+              "RelativeDocumentMoniker": "JobPortal\\wwwroot\\Layout\\assets\\CoverLetter.css",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\wwwroot\\Layout\\assets\\CoverLetter.css",
+              "RelativeToolTip": "JobPortal\\wwwroot\\Layout\\assets\\CoverLetter.css",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAAwCUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-03T22:19:44.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployerController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Controllers\\EmployerController.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Controllers\\EmployerController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Controllers\\EmployerController.cs",
+              "RelativeToolTip": "JobPortal\\Controllers\\EmployerController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAlwFsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:05:21.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeekerController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Controllers\\SeekerController.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Controllers\\SeekerController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Controllers\\SeekerController.cs*",
+              "RelativeToolTip": "JobPortal\\Controllers\\SeekerController.cs*",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAqwLgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T20:49:40.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShowProfileVM.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\ViewModels\\ShowProfileVM.cs",
+              "RelativeDocumentMoniker": "JobPortal\\ViewModels\\ShowProfileVM.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\ViewModels\\ShowProfileVM.cs",
+              "RelativeToolTip": "JobPortal\\ViewModels\\ShowProfileVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:11:35.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAHYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T06:56:23.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T00:25:42.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShowJobApplicantProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\ShowJobApplicantProfile.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Employer\\ShowJobApplicantProfile.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\ShowJobApplicantProfile.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Employer\\ShowJobApplicantProfile.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T06:26:06.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ShowProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Account\\ShowProfile.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Account\\ShowProfile.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Account\\ShowProfile.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Account\\ShowProfile.cshtml",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAqwK4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T06:26:17.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CoverLetter.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Seeker\\CoverLetter.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Seeker\\CoverLetter.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Seeker\\CoverLetter.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Seeker\\CoverLetter.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T22:14:17.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Dashboared.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\Dashboared.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Employer\\Dashboared.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Employer\\Dashboared.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Employer\\Dashboared.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T21:18:52.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T23:31:58.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "JobPortal\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T00:21:29.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\wwwroot\\Layout\\assets\\style.css",
+              "RelativeDocumentMoniker": "JobPortal\\wwwroot\\Layout\\assets\\style.css",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\wwwroot\\Layout\\assets\\style.css",
+              "RelativeToolTip": "JobPortal\\wwwroot\\Layout\\assets\\style.css",
+              "ViewState": "AgIAALkEAAAAAAAAAAAAwNoEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-04T00:47:53.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployerDashboardVM.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\ViewModels\\EmployerDashboardVM.cs",
+              "RelativeDocumentMoniker": "JobPortal\\ViewModels\\EmployerDashboardVM.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\ViewModels\\EmployerDashboardVM.cs",
+              "RelativeToolTip": "JobPortal\\ViewModels\\EmployerDashboardVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:07:05.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JobWithMetricsVM.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\ViewModels\\JobWithMetricsVM.cs",
+              "RelativeDocumentMoniker": "JobPortal\\ViewModels\\JobWithMetricsVM.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\ViewModels\\JobWithMetricsVM.cs",
+              "RelativeToolTip": "JobPortal\\ViewModels\\JobWithMetricsVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:06:14.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "JobPortal\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T20:52:50.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "JobAnalyticsService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\IService\\JobAnalyticsService.cs",
+              "RelativeDocumentMoniker": "JobPortal\\IService\\JobAnalyticsService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\IService\\JobAnalyticsService.cs",
+              "RelativeToolTip": "JobPortal\\IService\\JobAnalyticsService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T20:45:00.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IJobAnalyticsService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\IService\\IJobAnalyticsService.cs",
+              "RelativeDocumentMoniker": "JobPortal\\IService\\IJobAnalyticsService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\IService\\IJobAnalyticsService.cs",
+              "RelativeToolTip": "JobPortal\\IService\\IJobAnalyticsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T20:44:00.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "JobPortal.csproj",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\JobPortal.csproj",
+              "RelativeDocumentMoniker": "JobPortal\\JobPortal.csproj",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\JobPortal.csproj",
+              "RelativeToolTip": "JobPortal\\JobPortal.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T20:42:48.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250903204145_add-analyticDashbard.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Migrations\\20250903204145_add-analyticDashbard.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Migrations\\20250903204145_add-analyticDashbard.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Migrations\\20250903204145_add-analyticDashbard.cs",
+              "RelativeToolTip": "JobPortal\\Migrations\\20250903204145_add-analyticDashbard.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T20:41:45.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "JobPortalContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Areas\\Identity\\Data\\JobPortalContext.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Areas\\Identity\\Data\\JobPortalContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Areas\\Identity\\Data\\JobPortalContext.cs",
+              "RelativeToolTip": "JobPortal\\Areas\\Identity\\Data\\JobPortalContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwB0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T20:40:40.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "JobMetricDaily.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Models\\JobMetricDaily.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Models\\JobMetricDaily.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Web_Pgu-main\\JobPortal\\Models\\JobMetricDaily.cs",
+              "RelativeToolTip": "JobPortal\\Models\\JobMetricDaily.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T20:38:42.888Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

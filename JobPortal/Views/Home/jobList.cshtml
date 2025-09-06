@@ -1,0 +1,122 @@
+﻿@model List<Job>
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Listings</title>
+    <link rel="stylesheet" href="~/Layout/assets/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+   
+</head>
+<body>
+
+    <div class="container">
+        <h2 class="title">Job Listings</h2>
+
+        <div class="search-bar">
+            <input type="text" placeholder="🔍 Search job titles" />
+            <input type="text" placeholder="Location" />
+        </div>
+
+        <section class="job-listings">
+            <h3>New Job Listings</h3>
+            @foreach (var job in Model)
+            {
+                if (job.Status == SD.StatusApproved)
+                {
+
+                    <div class="job-card">
+                        <div class="job-info">
+
+                            <table class="job-table">
+
+                                <tr>
+                                    <th>Company Name</th>
+                                    <td>@job.CompanyName</td>
+                                </tr>
+                                <tr>
+                                    <th>Job Title</th>
+                                    <td>@job.Title</td>
+                                </tr>
+                                <tr>
+                                    <th>Offer Status</th>
+                                    <td>@job.CompanyStutus</td>
+                                </tr>
+                                <tr>
+                                    <th>Submission Date</th>
+                                    <td>@job.Created.ToString("yyyy-MM-dd")</td>
+                                </tr>
+
+                            </table>
+
+                            <!-- دکمه‌ها -->
+                            <div class="job-actions">
+                                <!-- رفتن به صفحه جزئیات -->
+                                <a asp-controller="Seeker" asp-action="jobDetail" asp-route-jobid="@job.Id"
+                                   class="apply-btn">Job Detail</a>
+
+                                <!-- افزودن به فیوریت با کلیک روی قلب -->
+                                <!-- دکمه قلب داخل کارت -->
+                                <button class="favorite-btn" onclick="toggleFavorite(@job.Id, this)" title="Add to favorites">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+
+                            </div>
+                        </div>
+
+                        <!-- لوگوی شرکت -->
+                        <img src="@("data:image/jpeg;base64," + Convert.ToBase64String(job.jobImage))" class="avator">
+                    </div>
+                }
+            }
+
+        
+
+        <div class="pagination">
+            <a href="#">&lt;</a>
+            <span class="active">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+            <a href="#">&gt;</a>
+        </div>
+    </div>
+    <script>
+        async function toggleFavorite(jobId, btnEl) {
+            const isActive = btnEl.classList.contains("active");
+            let url = isActive ? `/Seeker/RemoveFavorite?jobId=${jobId}`
+                : `/Seeker/AddFavorite?jobId=${jobId}`;
+            let method = "POST";
+
+            try {
+                const res = await fetch(url, { method });
+                if (res.ok) {
+                    const icon = btnEl.querySelector("i");
+                    if (isActive) {
+                        // حذف از فیوریت
+                        btnEl.classList.remove("active");
+                        icon.classList.remove("fa-solid");
+                        icon.classList.add("fa-regular");
+                    } else {
+                        // افزودن به فیوریت
+                        btnEl.classList.add("active");
+                        icon.classList.remove("fa-regular");
+                        icon.classList.add("fa-solid");
+                    }
+                } else {
+                    alert("Error processing request!");
+                }
+            } catch (err) {
+                alert("Network error!");
+            }
+        }
+    </script>
+
+</body>
+
+</html>

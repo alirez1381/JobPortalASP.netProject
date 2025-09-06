@@ -1,0 +1,154 @@
+﻿
+@{
+    ViewData["Title"] = "jobDetail";
+}
+@model JobPortal.ViewModels.JobDtailVM;
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details - Senior Python Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/layout/assets/job Detail.css" />
+
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="logo-container">
+            <div class="logo">JC</div>
+            <div class="logo-text">JobConnect</div>
+        </div>
+
+        <a href="job_listing.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Jobs
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="job-details-container">
+            <div class="job-header">
+                <img src="@("data:image/jpeg;base64," + Convert.ToBase64String(@Model.logo))" alt="Python Developer" class="job-image">
+
+
+
+                <h1 class="job-title">@Model.jobtitel</h1>
+
+                <div class="company-location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>@Model.location</span>
+                </div>
+
+                <div class="job-meta">
+                    <div class="meta-item">
+                        <span class="meta-icon">📝</span>
+                        <div>
+                            <strong>Contract Type:</strong> @Model.jobtitel
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">💰</span>
+                        <div>
+                            <strong>Salary:</strong> @($"{Model.maxSalary}_{Model.maxSalary}")
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">📅</span>
+                        <div>
+                            <strong>Posted:</strong> @Model.date
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">⏳</span>
+                        <div>
+                            <strong>Experience Level:</strong>@Model.ExprinceLevel
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="job-content">
+                <div class="salary-range">
+                    <div class="salary-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div>
+                        <div>Salary Range</div>
+                        <div class="salary-amount">@($"{Model.maxSalary}_{Model.maxSalary}")</div>
+                    </div>
+                </div>
+
+                <div class="section-title">
+                    <i class="fas fa-info-circle"></i> About the job
+                </div>
+                <p class="job-description">
+                    @Model.aboutjob
+                </p>
+
+
+
+                <div class="company-contact">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <div>Company Contact</div>
+                        <div class="contact-email">
+                            Email:@Model.email
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="apply-section">
+                <form asp-action="JobApply" asp-controller="Seeker" method="get">
+                    <input type="hidden" name="JobId" value="@Model.jobid" />
+                    <button type="submit" class="apply-button">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </form>
+            </div>
+
+           
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animation for elements
+            const elements = document.querySelectorAll('.job-title, .meta-item, .section-title, .requirements-list li');
+
+            elements.forEach((element, index) => {
+                element.style.opacity = "0";
+                element.style.transform = "translateY(20px)";
+                element.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+
+                setTimeout(() => {
+                    element.style.opacity = "1";
+                    element.style.transform = "translateY(0)";
+                }, 100 + (index * 100));
+            });
+
+            // Apply button animation
+            // const applyButton = document.querySelector('.apply-button');
+            // applyButton.addEventListener('click', function() {
+            //     this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+
+            //     setTimeout(() => {
+            //         alert('Application submitted successfully!');
+            //         this.innerHTML = '<i class="fas fa-check"></i> Applied Successfully';
+            //         this.style.background = '#10b981';
+
+            //         setTimeout(() => {
+            //             this.innerHTML = '<i class="fas fa-paper-plane"></i> Apply Now';
+            //             this.style.background = '';
+            //         }, 2000);
+            //     }, 1500);
+            // });
+        });
+    </script>
+</body>
+</html>
+
